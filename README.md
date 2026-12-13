@@ -21,7 +21,9 @@ Código: [`app/src/main/java/com/vilo/apagarpantalla/`](app/src/main/java/com/vi
 
 ## Instalar (usuarios)
 
-1. Descarga el `ApagarPantalla.apk` desde la sección **[Releases](https://github.com/vilorianavarro-cloud/apagar-pantalla-tv/releases)**.
+### ⬇️ [Descargar APK (última versión)](https://github.com/vilorianavarro-cloud/apagar-pantalla-tv/releases/latest/download/ApagarPantalla.apk)
+
+1. Descarga el `ApagarPantalla.apk` con el botón de arriba (o desde la sección **[Releases](https://github.com/vilorianavarro-cloud/apagar-pantalla-tv/releases)**).
 2. Pásalo a la TV (con un gestor de archivos, Downloader, o `adb install ApagarPantalla.apk`).
 3. Abre la app **Apagar Pantalla** y sigue los pasos en pantalla:
    1. **Activar el servicio de accesibilidad** y encender "Apagar Pantalla". En Android 13/14, si el sistema lo bloquea como "ajuste restringido", ve a Ajustes → Apps → Apagar Pantalla → (menú) **Permitir ajustes restringidos**, y vuelve a activarlo.
