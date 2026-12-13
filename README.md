@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/58c2cb75-0107-4c1a-8d92-f49025d18e3f
-
 # Apagar Pantalla (Picture Off) para TV con chip MediaTek
 
 App para Android TV / Google TV que **apaga por completo el panel (la retroiluminación) dejando el sonido sonando**, igual que hace el reproductor nativo de algunos televisores ("Medios"). Ideal para **escuchar música o radio con la pantalla totalmente apagada**, ahorrando consumo y vida útil del panel.
