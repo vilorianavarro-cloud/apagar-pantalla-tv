@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/58c2cb75-0107-4c1a-8d92-f49025d18e3f
+
 # Apagar Pantalla (Picture Off) para TV con chip MediaTek
 
 App para Android TV / Google TV que **apaga por completo el panel (la retroiluminación) dejando el sonido sonando**, igual que hace el reproductor nativo de algunos televisores ("Medios"). Ideal para **escuchar música o radio con la pantalla totalmente apagada**, ahorrando consumo y vida útil del panel.
@@ -21,10 +25,8 @@ Código: [`app/src/main/java/com/vilo/apagarpantalla/`](app/src/main/java/com/vi
 
 ## Demo
 
-<!-- Reemplaza la linea de abajo por la URL del video que te da GitHub al arrastrarlo
-     (tipo https://github.com/vilorianavarro-cloud/apagar-pantalla-tv/assets/XXXX/xxxx.mp4).
-     Dejala SOLA en su propia linea, sin ![]() ni <> , y GitHub la convierte en reproductor. -->
-PEGA_AQUI_LA_URL_DEL_VIDEO
+
+https://github.com/user-attachments/assets/00a610eb-87ac-4b4c-9860-024e57d7957a
 
 ## Instalar (usuarios)
 
