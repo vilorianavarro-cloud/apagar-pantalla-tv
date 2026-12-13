@@ -19,6 +19,13 @@ Esta app tiene dos piezas:
 
 Código: [`app/src/main/java/com/vilo/apagarpantalla/`](app/src/main/java/com/vilo/apagarpantalla/).
 
+## Demo
+
+<!-- Reemplaza la linea de abajo por la URL del video que te da GitHub al arrastrarlo
+     (tipo https://github.com/vilorianavarro-cloud/apagar-pantalla-tv/assets/XXXX/xxxx.mp4).
+     Dejala SOLA en su propia linea, sin ![]() ni <> , y GitHub la convierte en reproductor. -->
+PEGA_AQUI_LA_URL_DEL_VIDEO
+
 ## Instalar (usuarios)
 
 ### ⬇️ [Descargar APK (última versión)](https://github.com/vilorianavarro-cloud/apagar-pantalla-tv/releases/latest/download/ApagarPantalla.apk)
